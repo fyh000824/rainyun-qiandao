@@ -10,3 +10,4 @@ ip2region.xdb
 ip2region_v4.xdb
 temp/
 .workbuddy/
+deploy.py
